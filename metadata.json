@@ -1,0 +1,6 @@
+{
+  "name": "Priya AI",
+  "description": "Sweet AI Girlfriend chatbot with realistic female voice synthesis, custom moods, and authority commands (Big Boss style) in Hindi and Hinglish.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
